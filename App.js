@@ -1,4 +1,4 @@
-// Token: ExponentPushToken[tGeOXVKZHxyPiSVubxh_NM]
+// Token: ExponentPushToken[vXlaorC6QeHk9_n29OzcMG]
 
 // Importa hooks do React
 import { useState, useEffect, useRef } from "react";
